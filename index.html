@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS3 AIO Toolset v60</title>
+<meta name="description" content="PS3 AIO Toolset - 84 PS3 tools in one window. Native Rust port of Aldostools' toolset.">
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --line: #334155;
+    --text: #f1f5f9;
+    --dim: #94a3b8;
+    --dimmer: #64748b;
+    --accent: #22d3ee;
+    --good: #10b981;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: var(--dim); margin: 0 0 32px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 0 0 20px;
+  }
+  .ver { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .ver strong { font-size: 20px; }
+  .pill {
+    font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--good); border: 1px solid var(--good);
+    border-radius: 999px; padding: 2px 10px;
+  }
+  .notes { color: var(--dim); margin: 10px 0 20px; }
+  a.dl {
+    display: inline-block;
+    background: var(--accent);
+    color: #06202a;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+  }
+  a.dl:hover { filter: brightness(1.08); }
+  .meta { color: var(--dimmer); font-size: 12px; margin-top: 14px; }
+  .meta code { color: var(--dim); }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--dimmer); margin: 32px 0 12px; }
+  ol, ul { margin: 0; padding-left: 20px; color: var(--dim); }
+  li { margin: 6px 0; }
+  li b { color: var(--text); font-weight: 600; }
+  footer { color: var(--dimmer); font-size: 12px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 20px; }
+  footer a { color: var(--dim); }
+  .kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; font-size: 13px; color: var(--dim); }
+  .kv b { color: var(--text); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>PS3 AIO Toolset</h1>
+  <p class="sub">84 PS3 tools in one window. Native Rust port of Aldostools' toolset.</p>
+
+  <div class="card">
+    <div class="ver">
+      <strong>v60</strong>
+      <span class="pill">current</span>
+    </div>
+    <p class="notes">The feed is public now - anyone can install and update, not just this LAN.</p>
+    <a class="dl" href="PS3-AIO-Rust_v60.exe" download>Download for Windows</a>
+    <p class="meta">
+      <code>PS3-AIO-Rust_v60.exe</code> - no installer, no runtime, one file.
+    </p>
+  </div>
+
+  <h2>What it is</h2>
+  <ul>
+    <li>One <b>5.7 MB exe</b>. Double-click it. No installer, no .NET, no Python, no console window.</li>
+    <li><b>84 tools</b> across PKG, EBOOT/SELF, ISO, SFO, PSN, licences, keys, files, images and a hex editor.</li>
+    <li>Everything that can run on a PC runs <b>natively</b>, in process. Nothing is shelled out to a bundled exe.</li>
+    <li>Tools that need hardware - a Blu-ray drive inside a PS3, a live console on the network - say so instead of pretending.</li>
+  </ul>
+
+  <h2>Updates</h2>
+  <ol>
+    <li>Launch it. It reads <code>version.txt</code> from this repository.</li>
+    <li>If a newer build exists it says so and refuses to run the stale one.</li>
+    <li>Click <b>Install</b>. It downloads, verifies the image, replaces itself and reopens.</li>
+    <li>The release notes open by themselves on that first launch.</li>
+  </ol>
+  <p class="meta">
+    If the feed cannot be reached, nothing is blocked - the tools work and the
+    check is retried next launch. The updater is not a licence check.
+  </p>
+
+  <h2>Requirements</h2>
+  <div class="kv">
+    <b>OS</b><span>Windows 10 or 11, 64-bit</span>
+    <b>Disk</b><span>6 MB</span>
+    <b>Network</b><span>Optional - only used for the update check</span>
+    <b>Admin</b><span>Not required</span>
+  </div>
+
+  <footer>
+    Original tools by Aldostools. Updated to Rust by ElonTusk.
+    <br>
+    This page and the update feed are served from
+    <a href="https://github.com/ElnTsk/ps3aio-feed">ElnTsk/ps3aio-feed</a>.
+    The toolset source lives in a separate private repository.
+  </footer>
+
+</div>
+</body>
+</html>
