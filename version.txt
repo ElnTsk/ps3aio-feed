@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=63.0.0
-notes=Browse filters, save re-signing, and PS3RIP is native now.
+version=65.0.0
+notes=Updater ignores a stray local update source; reads the real feed.
