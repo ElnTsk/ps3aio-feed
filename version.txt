@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=60.0.0
-notes=The feed is public now - anyone can install and update, not just this LAN.
+version=61.0.0
+notes=Build v61.
