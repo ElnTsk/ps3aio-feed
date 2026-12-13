@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=66.0.0
-notes=Updates swap silently; no more black console window.
+version=67.0.0
+notes=Confirms the silent update swap; no console window.
