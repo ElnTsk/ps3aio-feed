@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=76.0.0
-notes=Decrypting is its own tool now - an Eboot Decrypter page under PS3 Eboot Tools, instead of a mode inside the resigner. The two signers are encrypt-only and name their output by themselves.
+version=77.0.0
+notes=Bruteforce Save Data rebuilt: .ps3savepatch engine, patch apply, global.conf and games.conf editors, save unlock.
