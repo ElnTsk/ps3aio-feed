@@ -19,4 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=75.0.0
+version=76.0.0
+notes=Decrypting is its own tool now - an Eboot Decrypter page under PS3 Eboot Tools, instead of a mode inside the resigner. The two signers are encrypt-only and name their output by themselves.
