@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=69.0.0
-notes=Shared copies update correctly; no token baked into the exe.
+version=70.0.0
+notes=Token-free build updates cleanly from the public feed.
