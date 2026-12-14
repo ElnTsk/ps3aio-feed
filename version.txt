@@ -20,4 +20,3 @@
 # that reason.
 
 version=73.0.0
-notes=Confirms the automatic update flow end to end.
