@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=70.0.0
-notes=Token-free build updates cleanly from the public feed.
+version=71.0.0
+notes=Dark theme stays put; feed URL and LAN host are obfuscated in the exe.
