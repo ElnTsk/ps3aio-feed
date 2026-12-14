@@ -19,5 +19,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=72.0.0
-notes=Auto-checks for updates every 10 min; tidied sidebar footer.
+version=73.0.0
+notes=Confirms the automatic update flow end to end.
