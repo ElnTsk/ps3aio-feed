@@ -21,5 +21,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=1.0.0-beta
-notes=PS3 AIO Toolset v1.0 Beta - first public release. 93 tools in one window.
+version=1.0.1-beta
+notes=PS3 AIO Toolset v1.0 Beta - first public release. 93 tools in one window. Per-row native badges removed, tool descriptions cleaned.
