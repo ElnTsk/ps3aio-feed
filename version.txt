@@ -7,6 +7,8 @@
 #
 # Editing a release means changing `version` here and nowhere else. The value is
 # the `version` field from Cargo.toml, three components, no leading v.
+# A staged build keeps its suffix here too (`1.0.0-beta`), so the feed and
+# the manifest name the same build.
 #
 # url    - the exe to download. Must be an http(s) URL ending in .exe, or it is
 #          ignored as a download target and the asset name is derived from the
@@ -19,5 +21,5 @@
 # name the same version, and `publish.ps1` writes both from here for exactly
 # that reason.
 
-version=77.0.0
-notes=Bruteforce Save Data rebuilt: .ps3savepatch engine, patch apply, global.conf and games.conf editors, save unlock.
+version=1.0.0-beta
+notes=PS3 AIO Toolset v1.0 Beta - first public release. 93 tools in one window.
